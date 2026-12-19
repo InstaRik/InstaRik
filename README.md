@@ -3,7 +3,7 @@ I'm currently employed at Solvware B.V. as Manager/Coordinating Developer
 
 ### Contact
 📫 You can contact me on discord my user is: instarik <br>
-Or via mail: [contact@rikvoogd.dev](mailto:contact@rikvoogd.dev)
+Or via mail: [contact@rikvoogd.nl](mailto:contact@rikvoogd.nl)
 
 <hr>
 
